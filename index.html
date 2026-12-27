@@ -1,6 +1,61 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ping Star - Ping Star</title><style>body{margin:0;background:#07142a;color:#e9eef7;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:720px;margin:auto;padding:32px 20px 64px}h1{font-size:30px;line-height:1.2;margin:18px 0 4px}h2{font-size:20px;margin:30px 0 6px;color:#c4f03a}a{color:#6fe0cf}nav a{margin-right:18px}small{color:#a9b6cc}hr{border:0;border-top:1px solid #2a4068;margin:44px 0}li{margin:5px 0}</style></head>
-<body><main><nav><a href="index.html">Ping Star</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
-<h1>Ping Star</h1><p>3D table tennis with real spin. Play solo, train, enter tournaments, or play friends online.</p>
-<p><a href="support.html">Get help</a></p>
-</main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ping Star: 3D table tennis for iPhone and iPad</title>
+<meta name="description" content="Ping Star is a 3D table tennis game for iPhone and iPad. Loop, block and smash with real spin, solo, in 2v2 doubles or online with friends.">
+<meta property="og:title" content="Ping Star"><meta property="og:description" content="3D table tennis with real spin."><meta property="og:type" content="website">
+<meta property="og:url" content="https://kendidang2k.github.io/ping-star/"><meta property="og:image" content="https://kendidang2k.github.io/ping-star/media/share.jpg">
+<link rel="icon" href="media/icon.png"><link rel="apple-touch-icon" href="media/icon.png">
+<style>
+@font-face{font-family:Exo2;src:url(media/exo2.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{color-scheme:dark;--blue:#0a3355;--deep:#061d36;--red:#8e4450;--cream:#f8f5e9;--lime:#c4e847}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--cream);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.go{font-family:Exo2,system-ui,sans-serif;font-style:italic;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,76px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:24px}
+p{margin:.7em 0 0;max-width:60ch}img,video{display:block;width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+.hero{position:relative;min-height:min(92vh,820px);display:flex;flex-direction:column;background:#0a3355;overflow:hidden}
+.hero>img{position:absolute;right:0;top:0;width:min(64vw,900px);height:100%;object-fit:cover;object-position:60% 50%;-webkit-mask:linear-gradient(90deg,transparent,#000 38%);mask:linear-gradient(90deg,transparent,#000 38%)}
+.hero>.w{position:relative;width:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding-block:18px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}.logo{font-size:24px;margin-right:18px}
+.pitch{margin-block:auto;padding-block:48px 72px}.pitch>*{max-width:560px}.pitch p{font-size:20px}
+.go{display:inline-block;background:var(--lime);color:#0a1a30;font-size:20px;text-decoration:none;padding:15px 28px;margin-top:28px;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.go:hover{background:#d6f56a}.soon{font-size:16px!important;opacity:.85}
+.band{padding-block:clamp(48px,7vw,96px)}.court{background:var(--red)}.table{background:var(--blue)}
+video{margin-top:28px;background:#000;aspect-ratio:16/9}.note{font-size:15px;opacity:.8}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin-top:36px}
+.modes .wide{grid-column:1/-1}.modes img{margin-bottom:18px}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin:36px 0 0}
+dt{font:italic 800 26px/1.2 Exo2,system-ui,sans-serif}dd{margin:6px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px}ul{margin:0;padding:0;list-style:none}li{padding:14px 0;border-bottom:1px solid #ffffff2e}li:first-child{padding-top:0}
+footer{padding-block:36px;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 26px}footer span{margin-right:auto}footer a{padding:6px 0}
+@media(max-width:760px){.hero{min-height:0}.hero>img{position:relative;order:2;width:100%;height:78vw;object-position:50% 60%;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}
+.pitch{padding-block:28px 8px}.modes,.split{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}nav{gap:0 18px;font-size:16px}.logo{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><img src="media/paddle.webp" width="1024" height="1024" alt="A red table tennis paddle and a white ball above a blue table">
+<div class="w"><nav aria-label="Main"><a class="logo" href="./">Ping Star</a><a href="#modes">Modes</a><a href="#shots">Shots</a><a href="#online">Online</a><a href="support.html">Support</a></nav></div>
+<div class="w pitch"><h1>Table tennis with real spin</h1><p>Read the spin, find your footing and release the loop at the right moment. Play solo, in doubles, or online with friends.</p>
+<a class="go" href="#trailer">Watch the trailer</a><p class="soon">Coming soon to iPhone and iPad. Free, with no ads.</p></div></header>
+<main>
+<section class="band" id="trailer"><div class="w"><h2>See it in play</h2>
+<video controls playsinline preload="none" poster="media/replay.webp" src="media/trailer.mp4" aria-label="Ping Star gameplay trailer"></video><p class="note">Recorded in the game. Captions are in Vietnamese; the game also plays in English and Simplified Chinese.</p></div></section>
+<section class="band court" id="modes"><div class="w"><h2>From first rally to the podium</h2><div class="modes">
+<article class="wide"><img loading="lazy" src="media/tournament.webp" width="1920" height="800" alt="Two players getting ready at a black table in the tournament arena"><h3>World Tournament</h3><p>64 athletes in 16 groups. Finish in the top two, then survive the knockouts, with walkouts, a referee and a trophy ceremony.</p></article>
+<article><img loading="lazy" src="media/doubles.webp" width="1600" height="736" alt="A doubles match with touch controls on screen"><h3>Doubles 2v2</h3><p>Partners take turns hitting, so clear the way after every shot.</p></article>
+<article><img loading="lazy" src="media/training.webp" width="1600" height="736" alt="The training screen showing the pivot loop drill"><h3>Training</h3><p>Start with the basics, then unlock advanced skills such as the pivot loop, backhand flick and drop shot.</p></article>
+</div></div></section>
+<section class="band table" id="shots"><div class="w"><h2>Pick the right shot</h2><dl>
+<div><dt>Loop</dt><dd>Hold to build power and release in the green for heavy topspin.</dd></div>
+<div><dt>Push</dt><dd>Keep short backspin balls low and safe.</dd></div>
+<div><dt>Block</dt><dd>Meet a fast attack early and send it straight back.</dd></div>
+<div><dt>Lob</dt><dd>Step away from the table and buy time with height.</dd></div>
+<div><dt>Smash</dt><dd>Jump on a high ball and end the point.</dd></div>
+<div><dt>Serve</dt><dd>Choose backspin, topspin or sidespin before every serve.</dd></div></dl></div></section>
+<section class="band" id="online"><div class="w split"><div><h2>Bring your friends</h2><p>Add a friend by player ID and invite them to a match. You can play as a guest, or register to keep your progress when you change device.</p></div>
+<ul><li>Friendly singles and 2v2 rooms</li><li>Scheduled online tournaments</li><li>Create your athlete: country, build, playing hand and outfit</li><li>Coins are earned by playing, never bought</li><li>Solo modes work offline</li></ul></div>
+<div class="w" style="margin-top:56px"><img loading="lazy" src="media/podium.webp" width="1920" height="860" alt="The champion raises the trophy on the podium"></div></section>
+</main>
+<footer class="table"><div class="w"><span>© 2026 Kendi Dang</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
+</body></html>
